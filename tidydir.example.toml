@@ -1,0 +1,8 @@
+fallback = "Misc"
+ignore = ["*.part", "*.crdownload", "*.tmp", "desktop.ini", "thumbs.db"]
+replace_defaults = false
+
+[categories]
+Photos = ["jpg", "jpeg", "png", "heic", "webp"]
+Ebooks = ["epub", "mobi", "azw3"]
+Design = ["psd", "ai", "fig", "xcf"]
